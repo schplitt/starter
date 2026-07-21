@@ -2,7 +2,7 @@
   "name": "@schplitt/starter",
   "version": "0.0.0",
   "type": "module",
-  "packageManager": "pnpm@11.10.0",
+  "packageManager": "pnpm@11.15.1",
   "description": "A minimal TypeScript starter template with ESM, Vitest, and ESLint",
   "keywords": [
     "typescript",

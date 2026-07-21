@@ -13,8 +13,8 @@ catalog:
   '@schplitt/eslint-config': ^1.5.2
   bumpp: ^11.1.0
   changelogithub: ^14.0.0
-  eslint: ^10.6.0
-  tsdown: ^0.22.4
+  eslint: ^10.7.0
+  tsdown: ^0.22.12
   typescript: ^6.0.3
   vitest: ^4.1.10
 
