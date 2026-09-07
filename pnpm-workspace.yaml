@@ -1,5 +1,7 @@
 catalogMode: prefer
 
+minimumReleaseAgeExclude:
+  - '@schplitt/eslint-config@1.5.4'
 shellEmulator: true
 
 trustPolicy: no-downgrade
@@ -10,13 +12,14 @@ trustPolicyExclude:
   - undici-types@6.21.0
 
 catalog:
-  '@schplitt/eslint-config': ^1.5.2
-  bumpp: ^11.1.0
-  changelogithub: ^14.0.0
-  eslint: ^10.7.0
-  tsdown: ^0.22.12
+  '@schplitt/eslint-config': ^1.5.4
+  bumpp: ^12.3.0
+  changelogithub: ^15.0.5
+  eslint: ^10.10.0
+  tsdown: ^0.23.0
   typescript: ^6.0.3
-  vitest: ^4.1.10
+  vitest: ^5.0.0
 
-onlyBuiltDependencies:
-  - esbuild
+allowBuilds:
+  esbuild: true
+
